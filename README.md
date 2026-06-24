@@ -1,4 +1,4 @@
-# Phase 1 — Static Website Hosting (Junior) 🟢
+# Phase 1 — Static Website Hosting 
 
 > **Proyek portofolio pertama Anda.** Hosting website statis (portofolio pribadi/landing
 > page) di AWS dengan HTTPS, CDN global, dan deploy otomatis. Sederhana tapi menyentuh
