@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiqri — Cloud Architect</title>
+  <meta name="description" content="Portofolio Cloud Architect — infrastruktur AWS sebagai kode (Terraform)." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <span class="brand">FIQRI</span>
+      <a href="https://github.com/sahrudindev" class="nav-link" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <div class="hero-inner">
+      <p class="eyebrow">Cloud Architect · AWS · Infrastructure as Code</p>
+      <h1>Merancang infrastruktur cloud yang <span>aman, hemat, &amp; otomatis</span>.</h1>
+      <p class="lead">
+        Portofolio proyek AWS nyata yang dibangun sepenuhnya dengan Terraform —
+        dari static hosting hingga platform Kubernetes, data pipeline, dan GenAI.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#projects">Lihat Proyek</a>
+        <a class="btn btn-ghost" href="#contact">Kontak</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects" class="section">
+      <h2>Proyek Portofolio</h2>
+      <p class="section-sub">Roadmap 7 phase — tiap proyek = repo + diagram + demo + tulisan.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Phase 1 · Live</span>
+          <h3>Static Website Hosting</h3>
+          <p>S3 (privat) + CloudFront (OAC) + HTTPS + CI/CD GitHub Actions. Situs ini sendiri berjalan di atasnya.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Phase 2</span>
+          <h3>Serverless REST API</h3>
+          <p>API Gateway + Lambda + DynamoDB + Cognito (JWT), IAM least-privilege.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Phase 3</span>
+          <h3>3-Tier Container App</h3>
+          <p>ECS Fargate + ALB + RDS PostgreSQL di VPC privat, Secrets Manager.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Phase 4</span>
+          <h3>Kubernetes Platform</h3>
+          <p>EKS + Helm + HPA + IRSA + observability (Prometheus/Grafana).</p>
+        </article>
+        <article class="card">
+          <span class="tag">Phase 5</span>
+          <h3>Data &amp; Analytics Pipeline</h3>
+          <p>Kinesis → Glue → Athena → QuickSight, orkestrasi Step Functions.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Phase 6 · 7</span>
+          <h3>Landing Zone &amp; GenAI</h3>
+          <p>Multi-account governance (Organizations/SCP) &amp; RAG chatbot di Bedrock.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stack">
+      <h2>Teknologi</h2>
+      <ul class="chips">
+        <li>AWS</li><li>Terraform</li><li>CloudFront</li><li>S3</li>
+        <li>ECS / EKS</li><li>Lambda</li><li>RDS / DynamoDB</li>
+        <li>GitHub Actions</li><li>Well-Architected</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <h2>Kontak</h2>
+    <p>Terbuka untuk peluang Cloud / DevOps Engineer &amp; Solutions Architect.</p>
+    <p class="muted">Dibangun dengan Terraform · Disajikan via CloudFront + S3</p>
+  </footer>
+</body>
+</html>

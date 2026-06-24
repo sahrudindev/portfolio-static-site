@@ -1,0 +1,13 @@
+# OPSIONAL — remote state (rekomendasi untuk tim/produksi).
+# Salin isi ke backend.tf, ganti nilainya dengan bucket & tabel dari Terraform_AWS/bootstrap,
+# lalu jalankan `terraform init -migrate-state`.
+#
+# terraform {
+#   backend "s3" {
+#     bucket         = "GANTI_DENGAN_STATE_BUCKET"
+#     key            = "portfolio/phase1/terraform.tfstate"
+#     region         = "ap-southeast-1"
+#     dynamodb_table = "GANTI_DENGAN_LOCK_TABLE"
+#     encrypt        = true
+#   }
+# }

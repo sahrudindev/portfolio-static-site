@@ -1,0 +1,13 @@
+# Salin ke terraform.tfvars lalu sesuaikan. (terraform.tfvars di-gitignore.)
+
+project     = "portfolio"
+environment = "prod"
+region      = "ap-southeast-1"
+
+# --- Domain kustom (opsional) ---
+# Kosongkan keduanya = pakai domain default CloudFront (gratis, tanpa beli domain).
+# domain_name      = "portfolio.namaanda.com"
+# hosted_zone_name = "namaanda.com"
+
+# --- CI/CD GitHub (opsional, isi setelah repo dibuat) ---
+# github_repo = "namaanda/portfolio-static-site"

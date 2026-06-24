@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+# Catatan: .terraform.lock.hcl SENGAJA di-commit (mengunci versi provider → CI reproducible).
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Variabel berisi nilai spesifik/rahasia — jangan commit (kecuali *.example)
+*.tfvars
+!*.tfvars.example
+backend.tf
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
